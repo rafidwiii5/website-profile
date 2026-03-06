@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website Rafi</title>
+
+<style>
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+padding-top:150px;
+}
+
+h1{
+font-size:50px;
+}
+
+p{
+font-size:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Halo, Gue Rafi</h1>
+<p>Mahasiswa Teknik Industri UNSIKA</p>
+<p>Ini website pertama gue.</p>
+
+</body>
+</html>
